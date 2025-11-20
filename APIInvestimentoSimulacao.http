@@ -1,0 +1,6 @@
+@APIInvestimentoSimulacao_HostAddress = http://localhost:5074
+
+GET {{APIInvestimentoSimulacao_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
